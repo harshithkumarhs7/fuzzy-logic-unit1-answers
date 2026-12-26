@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="315" viewBox="0 0 680 315" role="img" aria-label="Q19: Height membership functions (short, medium height, tall)">
+<title>Q19: Height membership functions (short, medium height, tall)</title>
+<rect width="680" height="315" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<style>text { font-family: Segoe UI, Arial, Helvetica, sans-serif; }</style>
+<text x="340.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Q19: Membership Functions for Height (Feet)</text>
+<text x="345.0" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Overlapping Linguistic Terms: Short, Medium Height, Tall</text>
+<line x1="70" y1="249.0" x2="620" y2="249.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62" y="253.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="70" y1="161.5" x2="620" y2="161.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62" y="165.5" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="70" y1="74.0" x2="620" y2="74.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62" y="78.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="70.0" y1="74" x2="70.0" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="70.0" y1="249" x2="70.0" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="70.0" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">4.5</text>
+<line x1="131.1" y1="74" x2="131.1" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="131.1" y1="249" x2="131.1" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="131.1" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">4.75</text>
+<line x1="192.2" y1="74" x2="192.2" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="192.2" y1="249" x2="192.2" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="192.2" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">5.0</text>
+<line x1="253.3" y1="74" x2="253.3" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="253.3" y1="249" x2="253.3" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="253.3" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">5.25</text>
+<line x1="314.4" y1="74" x2="314.4" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="314.4" y1="249" x2="314.4" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="314.4" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">5.5</text>
+<line x1="375.6" y1="74" x2="375.6" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="375.6" y1="249" x2="375.6" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="375.6" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">5.75</text>
+<line x1="436.7" y1="74" x2="436.7" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="436.7" y1="249" x2="436.7" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="436.7" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">6.0</text>
+<line x1="497.8" y1="74" x2="497.8" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="497.8" y1="249" x2="497.8" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="497.8" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">6.25</text>
+<line x1="558.9" y1="74" x2="558.9" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="558.9" y1="249" x2="558.9" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="558.9" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">6.5</text>
+<line x1="620.0" y1="74" x2="620.0" y2="249" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="620.0" y1="249" x2="620.0" y2="253" stroke="#334155" stroke-width="1"/>
+<text x="620.0" y="266" text-anchor="middle" font-size="10.5" fill="#64748B">6.75</text>
+<line x1="70" y1="249" x2="628" y2="249" stroke="#334155" stroke-width="1.4"/>
+<polygon points="631,249 624,245.5 624,252.5" fill="#334155"/>
+<line x1="70" y1="249" x2="70" y2="66" stroke="#334155" stroke-width="1.4"/>
+<polygon points="70,63 66.5,70 73.5,70" fill="#334155"/>
+<text x="345.0" y="285" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">Height x (feet)  [5.0 ft ≈ 152 cm, 5.5 ft ≈ 168 cm, 6.0 ft ≈ 183 cm]</text>
+<text x="32" y="161.5" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 32 161.5)">μ(x)</text>
+<polyline points="70.0,74.0 192.2,74.0 314.4,249.0 620.0,249.0" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70.0,249.0 192.2,249.0 314.4,74.0 436.7,249.0 620.0,249.0" fill="none" stroke="#059669" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70.0,249.0 314.4,249.0 436.7,74.0 620.0,74.0" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="253.3" cy="161.5" r="3.6" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+<text x="253.3" y="151.5" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(5.25, 0.5)</text>
+<circle cx="375.6" cy="161.5" r="3.6" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+<text x="375.6" y="151.5" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(5.75, 0.5)</text>
+<text x="131.1" y="90.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">Short</text>
+<text x="314.4" y="100.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#059669">Medium Height</text>
+<text x="522.2" y="90.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#DC2626">Tall</text>
+</svg>

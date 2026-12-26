@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="305" viewBox="0 0 760 305" role="img" aria-label="Q13: Membership function for Highly educated">
+<title>Q13: Membership function for Highly educated</title>
+<rect width="760" height="305" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<style>text { font-family: Segoe UI, Arial, Helvetica, sans-serif; }</style>
+<text x="380.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Q13: Fuzzy Set &quot;Highly Educated&quot;</text>
+<text x="207.5" y="58" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(a) Continuous L-Function</text>
+<line x1="60" y1="245.0" x2="355" y2="245.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="52" y="249.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="60" y1="158.5" x2="355" y2="158.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="52" y="162.5" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="60" y1="72.0" x2="355" y2="72.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="52" y="76.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="60.0" y1="72" x2="60.0" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="60.0" y1="245" x2="60.0" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="60.0" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">0</text>
+<line x1="119.0" y1="72" x2="119.0" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="119.0" y1="245" x2="119.0" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="119.0" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">5</text>
+<line x1="178.0" y1="72" x2="178.0" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="178.0" y1="245" x2="178.0" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="178.0" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">10</text>
+<line x1="237.0" y1="72" x2="237.0" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="237.0" y1="245" x2="237.0" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="237.0" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">15</text>
+<line x1="296.0" y1="72" x2="296.0" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="296.0" y1="245" x2="296.0" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="296.0" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">20</text>
+<line x1="355.0" y1="72" x2="355.0" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="355.0" y1="245" x2="355.0" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="355.0" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">25</text>
+<line x1="60" y1="245" x2="363" y2="245" stroke="#334155" stroke-width="1.4"/>
+<polygon points="366,245 359,241.5 359,248.5" fill="#334155"/>
+<line x1="60" y1="245" x2="60" y2="64" stroke="#334155" stroke-width="1.4"/>
+<polygon points="60,61 56.5,68 63.5,68" fill="#334155"/>
+<text x="207.5" y="281" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">Years of formal education (x)</text>
+<text x="22" y="158.5" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 22 158.5)">μ_H(x)</text>
+<polyline points="60.0,245.0 178.0,245.0 296.0,72.0 355.0,72.0" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="237.0,245.0 237.0,158.5 60.0,158.5" fill="none" stroke="#64748B" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
+<circle cx="178.0" cy="245.0" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="178.0" y="259.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(10, 0)</text>
+<circle cx="237.0" cy="158.5" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="229.0" y="149.5" text-anchor="end" font-size="10" font-weight="500" fill="#334155">(15, 0.5)</text>
+<circle cx="296.0" cy="72.0" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="296.0" y="88.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(20, 1)</text>
+<text x="577.5" y="58" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(b) Discrete Representation</text>
+<line x1="430" y1="245.0" x2="725" y2="245.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="422" y="249.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="430" y1="158.5" x2="725" y2="158.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="422" y="162.5" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="430" y1="72.0" x2="725" y2="72.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="422" y="76.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="454.6" y1="72" x2="454.6" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="454.6" y1="245" x2="454.6" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="454.6" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">Prim.</text>
+<line x1="503.8" y1="72" x2="503.8" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="503.8" y1="245" x2="503.8" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="503.8" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">HS</text>
+<line x1="552.9" y1="72" x2="552.9" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="552.9" y1="245" x2="552.9" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="552.9" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">Dipl.</text>
+<line x1="602.1" y1="72" x2="602.1" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="602.1" y1="245" x2="602.1" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="602.1" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">B.Sc</text>
+<line x1="651.2" y1="72" x2="651.2" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="651.2" y1="245" x2="651.2" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="651.2" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">M.Sc</text>
+<line x1="700.4" y1="72" x2="700.4" y2="245" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="700.4" y1="245" x2="700.4" y2="249" stroke="#334155" stroke-width="1"/>
+<text x="700.4" y="262" text-anchor="middle" font-size="10.5" fill="#64748B">PhD</text>
+<line x1="430" y1="245" x2="733" y2="245" stroke="#334155" stroke-width="1.4"/>
+<polygon points="736,245 729,241.5 729,248.5" fill="#334155"/>
+<line x1="430" y1="245" x2="430" y2="64" stroke="#334155" stroke-width="1.4"/>
+<polygon points="430,61 426.5,68 433.5,68" fill="#334155"/>
+<text x="577.5" y="281" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">Qualification level</text>
+<text x="392" y="158.5" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 392 158.5)">μ_H(x)</text>
+<rect x="440.6" y="245.0" width="28" height="0.0" rx="2" fill="#059669" fill-opacity="0.82"/>
+<text x="454.6" y="240.0" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">0</text>
+<rect x="489.8" y="227.7" width="28" height="17.3" rx="2" fill="#059669" fill-opacity="0.82"/>
+<text x="503.8" y="222.7" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">0.1</text>
+<rect x="538.9" y="193.1" width="28" height="51.9" rx="2" fill="#059669" fill-opacity="0.82"/>
+<text x="552.9" y="188.1" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">0.3</text>
+<rect x="588.1" y="141.2" width="28" height="103.8" rx="2" fill="#059669" fill-opacity="0.82"/>
+<text x="602.1" y="136.2" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">0.6</text>
+<rect x="637.2" y="98.0" width="28" height="147.0" rx="2" fill="#059669" fill-opacity="0.82"/>
+<text x="651.2" y="93.0" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">0.85</text>
+<rect x="686.4" y="72.0" width="28" height="173.0" rx="2" fill="#059669" fill-opacity="0.82"/>
+<text x="700.4" y="67.0" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">1</text>
+</svg>

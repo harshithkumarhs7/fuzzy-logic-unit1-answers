@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-label="Q14: Membership functions for Rod, Cylinder, and Disk">
+<title>Q14: Membership functions for Rod, Cylinder, and Disk</title>
+<rect width="760" height="320" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<style>text { font-family: Segoe UI, Arial, Helvetica, sans-serif; }</style>
+<text x="380.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Q14: Membership Functions for Geometric Shapes</text>
+<text x="240.0" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(a) Piecewise-Linear MFs vs. d/h</text>
+<line x1="60" y1="252.0" x2="420" y2="252.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="52" y="256.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="60" y1="163.0" x2="420" y2="163.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="52" y="167.0" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="60" y1="74.0" x2="420" y2="74.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="52" y="78.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="60.0" y1="74" x2="60.0" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="60.0" y1="252" x2="60.0" y2="256" stroke="#334155" stroke-width="1"/>
+<text x="60.0" y="269" text-anchor="middle" font-size="10.5" fill="#64748B">0</text>
+<line x1="78.0" y1="74" x2="78.0" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="78.0" y1="252" x2="78.0" y2="256" stroke="#334155" stroke-width="1"/>
+<text x="78.0" y="269" text-anchor="middle" font-size="10.5" fill="#64748B">0.2</text>
+<line x1="150.0" y1="74" x2="150.0" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="150.0" y1="252" x2="150.0" y2="256" stroke="#334155" stroke-width="1"/>
+<text x="150.0" y="269" text-anchor="middle" font-size="10.5" fill="#64748B">1</text>
+<line x1="240.0" y1="74" x2="240.0" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="240.0" y1="252" x2="240.0" y2="256" stroke="#334155" stroke-width="1"/>
+<text x="240.0" y="269" text-anchor="middle" font-size="10.5" fill="#64748B">2</text>
+<line x1="330.0" y1="74" x2="330.0" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="330.0" y1="252" x2="330.0" y2="256" stroke="#334155" stroke-width="1"/>
+<text x="330.0" y="269" text-anchor="middle" font-size="10.5" fill="#64748B">3</text>
+<line x1="420.0" y1="74" x2="420.0" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="420.0" y1="252" x2="420.0" y2="256" stroke="#334155" stroke-width="1"/>
+<text x="420.0" y="269" text-anchor="middle" font-size="10.5" fill="#64748B">4</text>
+<line x1="60" y1="252" x2="428" y2="252" stroke="#334155" stroke-width="1.4"/>
+<polygon points="431,252 424,248.5 424,255.5" fill="#334155"/>
+<line x1="60" y1="252" x2="60" y2="66" stroke="#334155" stroke-width="1.4"/>
+<polygon points="60,63 56.5,70 63.5,70" fill="#334155"/>
+<text x="240.0" y="288" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">Aspect ratio r = d / h</text>
+<text x="22" y="163.0" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 22 163.0)">μ(r)</text>
+<polyline points="60.0,74.0 78.0,74.0 150.0,252.0 420.0,252.0" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60.0,252.0 78.0,252.0 150.0,74.0 330.0,252.0 420.0,252.0" fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60.0,252.0 150.0,252.0 330.0,74.0 420.0,74.0" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="114.0" cy="163.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+<text x="114.0" y="153.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">0.6</text>
+<circle cx="240.0" cy="163.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+<text x="240.0" y="153.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">2.0</text>
+<circle cx="150.0" cy="74.0" r="3.2" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+<text x="162.0" y="89.0" text-anchor="start" font-size="10" font-weight="500" fill="#334155">prototype (1, 1)</text>
+<line x1="95" y1="296" x2="117" y2="296" stroke="#2563EB" stroke-width="2.6"/>
+<text x="123" y="300" font-size="11" fill="#334155">Rod</text>
+<line x1="190" y1="296" x2="212" y2="296" stroke="#059669" stroke-width="2.6"/>
+<text x="218" y="300" font-size="11" fill="#334155">Cylinder</text>
+<line x1="310" y1="296" x2="332" y2="296" stroke="#DC2626" stroke-width="2.6"/>
+<text x="338" y="300" font-size="11" fill="#334155">Disk</text>
+<text x="605.0" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(b) 2D (d, h) Regions (Source 03 p. 9)</text>
+<line x1="490" y1="252" x2="728" y2="252" stroke="#334155" stroke-width="1.4"/>
+<polygon points="731,252 724,248.5 724,255.5" fill="#334155"/>
+<line x1="490" y1="252" x2="490" y2="66" stroke="#334155" stroke-width="1.4"/>
+<polygon points="490,63 486.5,70 493.5,70" fill="#334155"/>
+<text x="605.0" y="278" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">height h →</text>
+<text x="472" y="163.0" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 472 163.0)">diameter d →</text>
+<ellipse cx="562" cy="132" rx="34" ry="52" transform="rotate(-12 562 132)" fill="#DC2626" fill-opacity="0.16" stroke="#DC2626" stroke-width="1.8"/>
+<ellipse cx="608" cy="172" rx="36" ry="58" transform="rotate(-48 608 172)" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<ellipse cx="658" cy="212" rx="54" ry="27" transform="rotate(6 658 212)" fill="#2563EB" fill-opacity="0.16" stroke="#2563EB" stroke-width="1.8"/>
+<text x="552" y="122" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">Disks (D)</text>
+<text x="608" y="176" text-anchor="middle" font-size="11" font-weight="600" fill="#059669">Cylinders (C)</text>
+<text x="666" y="217" text-anchor="middle" font-size="11" font-weight="600" fill="#2563EB">Rods (R)</text>
+<text x="605.0" y="297" text-anchor="middle" font-size="10" fill="#64748B">Overlap reflects gradual transition</text>
+</svg>

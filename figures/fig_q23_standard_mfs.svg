@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="305" viewBox="0 0 760 305" role="img" aria-label="Q23: Triangular, Trapezoidal, and Gaussian membership functions">
+<title>Q23: Triangular, Trapezoidal, and Gaussian membership functions</title>
+<rect width="760" height="305" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<style>text { font-family: Segoe UI, Arial, Helvetica, sans-serif; }</style>
+<text x="380.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Q23: Standard Parameterized Membership Functions</text>
+<text x="147.5" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(i) Triangular (a, b, c)</text>
+<line x1="55" y1="236.0" x2="240" y2="236.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="47" y="240.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="55" y1="155.0" x2="240" y2="155.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="47" y="159.0" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="55" y1="74.0" x2="240" y2="74.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="47" y="78.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="92.0" y1="74" x2="92.0" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="92.0" y1="236" x2="92.0" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="92.0" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">a</text>
+<line x1="147.5" y1="74" x2="147.5" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="147.5" y1="236" x2="147.5" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="147.5" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">b</text>
+<line x1="203.0" y1="74" x2="203.0" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="203.0" y1="236" x2="203.0" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="203.0" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">c</text>
+<line x1="55" y1="236" x2="248" y2="236" stroke="#334155" stroke-width="1.4"/>
+<polygon points="251,236 244,232.5 244,239.5" fill="#334155"/>
+<line x1="55" y1="236" x2="55" y2="66" stroke="#334155" stroke-width="1.4"/>
+<polygon points="55,63 51.5,70 58.5,70" fill="#334155"/>
+<text x="147.5" y="272" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">x</text>
+<text x="17" y="155.0" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 17 155.0)">μ(x)</text>
+<polyline points="55.0,236.0 92.0,236.0 147.5,74.0 203.0,236.0 240.0,236.0" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="92.0" cy="236.0" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="147.5" cy="74.0" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="147.5" y="90.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(b, 1)</text>
+<circle cx="203.0" cy="236.0" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="387.5" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(ii) Trapezoidal (a, b, c, d)</text>
+<line x1="295" y1="236.0" x2="480" y2="236.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="287" y="240.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="295" y1="155.0" x2="480" y2="155.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="287" y="159.0" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="295" y1="74.0" x2="480" y2="74.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="287" y="78.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="322.8" y1="74" x2="322.8" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="322.8" y1="236" x2="322.8" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="322.8" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">a</text>
+<line x1="359.8" y1="74" x2="359.8" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="359.8" y1="236" x2="359.8" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="359.8" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">b</text>
+<line x1="415.2" y1="74" x2="415.2" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="415.2" y1="236" x2="415.2" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="415.2" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">c</text>
+<line x1="452.2" y1="74" x2="452.2" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="452.2" y1="236" x2="452.2" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="452.2" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">d</text>
+<line x1="295" y1="236" x2="488" y2="236" stroke="#334155" stroke-width="1.4"/>
+<polygon points="491,236 484,232.5 484,239.5" fill="#334155"/>
+<line x1="295" y1="236" x2="295" y2="66" stroke="#334155" stroke-width="1.4"/>
+<polygon points="295,63 291.5,70 298.5,70" fill="#334155"/>
+<text x="387.5" y="272" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">x</text>
+<text x="257" y="155.0" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 257 155.0)">μ(x)</text>
+<polyline points="295.0,236.0 322.8,236.0 359.8,74.0 415.2,74.0 452.2,236.0 480.0,236.0" fill="none" stroke="#059669" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="322.8" cy="236.0" r="3.4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="359.8" cy="74.0" r="3.4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="415.2" cy="74.0" r="3.4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="452.2" cy="236.0" r="3.4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+<text x="387.5" y="90" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">core [b, c]</text><text x="627.5" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">(iii) Gaussian (c=5, m=2)</text>
+<line x1="535" y1="236.0" x2="720" y2="236.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="527" y="240.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="535" y1="155.0" x2="720" y2="155.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="527" y="159.0" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="535" y1="74.0" x2="720" y2="74.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="527" y="78.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="553.5" y1="74" x2="553.5" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="553.5" y1="236" x2="553.5" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="553.5" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">1</text>
+<line x1="627.5" y1="74" x2="627.5" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="627.5" y1="236" x2="627.5" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="627.5" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">c=5</text>
+<line x1="701.5" y1="74" x2="701.5" y2="236" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="701.5" y1="236" x2="701.5" y2="240" stroke="#334155" stroke-width="1"/>
+<text x="701.5" y="253" text-anchor="middle" font-size="10.5" fill="#64748B">9</text>
+<line x1="535" y1="236" x2="728" y2="236" stroke="#334155" stroke-width="1.4"/>
+<polygon points="731,236 724,232.5 724,239.5" fill="#334155"/>
+<line x1="535" y1="236" x2="535" y2="66" stroke="#334155" stroke-width="1.4"/>
+<polygon points="535,63 531.5,70 538.5,70" fill="#334155"/>
+<text x="627.5" y="272" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">x</text>
+<text x="497" y="155.0" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 497 155.0)">μ(x)</text>
+<polyline points="535.0,236.0 536.9,236.0 538.7,236.0 540.5,236.0 542.4,236.0 544.2,236.0 546.1,236.0 548.0,236.0 549.8,236.0 551.6,236.0 553.5,236.0 555.4,236.0 557.2,236.0 559.0,236.0 560.9,236.0 562.8,236.0 564.6,236.0 566.5,236.0 568.3,236.0 570.1,236.0 572.0,236.0 573.9,236.0 575.7,236.0 577.5,236.0 579.4,236.0 581.2,236.0 583.1,235.9 585.0,235.9 586.8,235.8 588.6,235.6 590.5,235.4 592.4,234.9 594.2,234.2 596.0,233.1 597.9,231.4 599.8,228.9 601.6,225.4 603.5,220.5 605.3,214.1 607.1,205.8 609.0,195.6 610.9,183.4 612.7,169.4 614.5,154.0 616.4,137.7 618.2,121.5 620.1,106.3 622.0,93.0 623.8,82.8 625.6,76.2 627.5,74.0 629.4,76.2 631.2,82.8 633.0,93.0 634.9,106.3 636.8,121.5 638.6,137.7 640.5,154.0 642.3,169.4 644.1,183.4 646.0,195.6 647.9,205.8 649.7,214.1 651.6,220.5 653.4,225.4 655.2,228.9 657.1,231.4 659.0,233.1 660.8,234.2 662.6,234.9 664.5,235.4 666.4,235.6 668.2,235.8 670.0,235.9 671.9,235.9 673.8,236.0 675.6,236.0 677.5,236.0 679.3,236.0 681.1,236.0 683.0,236.0 684.9,236.0 686.7,236.0 688.5,236.0 690.4,236.0 692.2,236.0 694.1,236.0 696.0,236.0 697.8,236.0 699.6,236.0 701.5,236.0 703.4,236.0 705.2,236.0 707.0,236.0 708.9,236.0 710.8,236.0 712.6,236.0 714.5,236.0 716.3,236.0 718.1,236.0 720.0,236.0" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="535.0,236.0 536.9,236.0 538.7,235.9 540.5,235.9 542.4,235.9 544.2,235.9 546.1,235.8 548.0,235.7 549.8,235.6 551.6,235.5 553.5,235.4 555.4,235.2 557.2,234.9 559.0,234.6 560.9,234.2 562.8,233.7 564.6,233.1 566.5,232.3 568.3,231.4 570.1,230.2 572.0,228.9 573.9,227.3 575.7,225.4 577.5,223.1 579.4,220.5 581.2,217.5 583.1,214.1 585.0,210.2 586.8,205.8 588.6,201.0 590.5,195.6 592.4,189.7 594.2,183.4 596.0,176.6 597.9,169.4 599.8,161.8 601.6,154.0 603.5,145.9 605.3,137.7 607.1,129.6 609.0,121.5 610.9,113.7 612.7,106.3 614.5,99.3 616.4,93.0 618.2,87.5 620.1,82.8 622.0,79.0 623.8,76.2 625.6,74.6 627.5,74.0 629.4,74.6 631.2,76.2 633.0,79.0 634.9,82.8 636.8,87.5 638.6,93.0 640.5,99.3 642.3,106.3 644.1,113.7 646.0,121.5 647.9,129.6 649.7,137.7 651.6,145.9 653.4,154.0 655.2,161.8 657.1,169.4 659.0,176.6 660.8,183.4 662.6,189.7 664.5,195.6 666.4,201.0 668.2,205.8 670.0,210.2 671.9,214.1 673.8,217.5 675.6,220.5 677.5,223.1 679.3,225.4 681.1,227.3 683.0,228.9 684.9,230.2 686.7,231.4 688.5,232.3 690.4,233.1 692.2,233.7 694.1,234.2 696.0,234.6 697.8,234.9 699.6,235.2 701.5,235.4 703.4,235.5 705.2,235.6 707.0,235.7 708.9,235.8 710.8,235.9 712.6,235.9 714.5,235.9 716.3,235.9 718.1,236.0 720.0,236.0" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<polyline points="535.0,223.8 536.9,222.4 538.7,221.0 540.5,219.5 542.4,217.8 544.2,216.0 546.1,214.1 548.0,212.0 549.8,209.8 551.6,207.5 553.5,205.0 555.4,202.3 557.2,199.6 559.0,196.6 560.9,193.5 562.8,190.3 564.6,186.9 566.5,183.4 568.3,179.8 570.1,176.0 572.0,172.1 573.9,168.0 575.7,163.9 577.5,159.7 579.4,155.4 581.2,151.1 583.1,146.7 585.0,142.2 586.8,137.7 588.6,133.3 590.5,128.8 592.4,124.4 594.2,120.1 596.0,115.8 597.9,111.6 599.8,107.6 601.6,103.7 603.5,100.0 605.3,96.4 607.1,93.0 609.0,89.9 610.9,87.0 612.7,84.4 614.5,82.0 616.4,79.9 618.2,78.1 620.1,76.7 622.0,75.5 623.8,74.7 625.6,74.2 627.5,74.0 629.4,74.2 631.2,74.7 633.0,75.5 634.9,76.7 636.8,78.1 638.6,79.9 640.5,82.0 642.3,84.4 644.1,87.0 646.0,89.9 647.9,93.0 649.7,96.4 651.6,100.0 653.4,103.7 655.2,107.6 657.1,111.6 659.0,115.8 660.8,120.1 662.6,124.4 664.5,128.8 666.4,133.3 668.2,137.7 670.0,142.2 671.9,146.7 673.8,151.1 675.6,155.4 677.5,159.7 679.3,163.9 681.1,168.0 683.0,172.1 684.9,176.0 686.7,179.8 688.5,183.4 690.4,186.9 692.2,190.3 694.1,193.5 696.0,196.6 697.8,199.6 699.6,202.3 701.5,205.0 703.4,207.5 705.2,209.8 707.0,212.0 708.9,214.1 710.8,216.0 712.6,217.8 714.5,219.5 716.3,221.0 718.1,222.4 720.0,223.8" fill="none" stroke="#D97706" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,3"/>
+<line x1="535" y1="288" x2="555" y2="288" stroke="#DC2626" stroke-width="2.2"/><text x="559" y="292" font-size="10" fill="#334155">s=0.6</text><line x1="598" y1="288" x2="618" y2="288" stroke="#7C3AED" stroke-width="2.2" stroke-dasharray="5,3"/><text x="622" y="292" font-size="10" fill="#334155">s=1.2</text><line x1="661" y1="288" x2="681" y2="288" stroke="#D97706" stroke-width="2.2" stroke-dasharray="2,3"/><text x="685" y="292" font-size="10" fill="#334155">s=2.2</text></svg>

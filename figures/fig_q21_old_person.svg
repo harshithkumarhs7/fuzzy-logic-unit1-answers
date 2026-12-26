@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="305" viewBox="0 0 640 305" role="img" aria-label="Q21: Membership function for Old person">
+<title>Q21: Membership function for Old person</title>
+<rect width="640" height="305" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<style>text { font-family: Segoe UI, Arial, Helvetica, sans-serif; }</style>
+<text x="320.0" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Q21: Fuzzy Membership Function — &quot;Old Person&quot;</text>
+<text x="327.5" y="56" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">L-Function (Piecewise Linear) vs. Smooth Sigmoid Alternative</text>
+<line x1="70" y1="243.0" x2="585" y2="243.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62" y="247.0" text-anchor="end" font-size="10.5" fill="#64748B">0</text>
+<line x1="70" y1="156.5" x2="585" y2="156.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62" y="160.5" text-anchor="end" font-size="10.5" fill="#64748B">0.5</text>
+<line x1="70" y1="70.0" x2="585" y2="70.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62" y="74.0" text-anchor="end" font-size="10.5" fill="#64748B">1</text>
+<line x1="70.0" y1="70" x2="70.0" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="70.0" y1="243" x2="70.0" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="70.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">0</text>
+<line x1="121.5" y1="70" x2="121.5" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="121.5" y1="243" x2="121.5" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="121.5" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">10</text>
+<line x1="173.0" y1="70" x2="173.0" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="173.0" y1="243" x2="173.0" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="173.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">20</text>
+<line x1="224.5" y1="70" x2="224.5" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="224.5" y1="243" x2="224.5" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="224.5" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">30</text>
+<line x1="276.0" y1="70" x2="276.0" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="276.0" y1="243" x2="276.0" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="276.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">40</text>
+<line x1="327.5" y1="70" x2="327.5" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="327.5" y1="243" x2="327.5" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="327.5" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">50</text>
+<line x1="379.0" y1="70" x2="379.0" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="379.0" y1="243" x2="379.0" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="379.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">60</text>
+<line x1="430.5" y1="70" x2="430.5" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="430.5" y1="243" x2="430.5" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="430.5" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">70</text>
+<line x1="482.0" y1="70" x2="482.0" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="482.0" y1="243" x2="482.0" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="482.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">80</text>
+<line x1="533.5" y1="70" x2="533.5" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="533.5" y1="243" x2="533.5" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="533.5" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">90</text>
+<line x1="585.0" y1="70" x2="585.0" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="585.0" y1="243" x2="585.0" y2="247" stroke="#334155" stroke-width="1"/>
+<text x="585.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748B">100</text>
+<line x1="70" y1="243" x2="593" y2="243" stroke="#334155" stroke-width="1.4"/>
+<polygon points="596,243 589,239.5 589,246.5" fill="#334155"/>
+<line x1="70" y1="243" x2="70" y2="62" stroke="#334155" stroke-width="1.4"/>
+<polygon points="70,59 66.5,66 73.5,66" fill="#334155"/>
+<text x="327.5" y="279" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155">Age x (years)</text>
+<text x="32" y="156.5" text-anchor="middle" font-size="11.5" font-weight="500" fill="#334155" transform="rotate(-90 32 156.5)">μ_Old(x)</text>
+<polyline points="70.0,243.0 327.5,243.0 430.5,70.0 585.0,70.0" fill="none" stroke="#2563EB" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70.0,243.0 80.3,243.0 90.6,243.0 100.9,243.0 111.2,243.0 121.5,243.0 131.8,243.0 142.1,243.0 152.4,243.0 162.7,243.0 173.0,242.9 183.3,242.9 193.6,242.9 203.9,242.8 214.2,242.7 224.5,242.6 234.8,242.4 245.1,242.1 255.4,241.6 265.7,240.9 276.0,239.9 286.3,238.4 296.6,236.2 306.9,233.1 317.2,228.6 327.5,222.4 337.8,213.9 348.1,203.0 358.4,189.4 368.7,173.6 379.0,156.5 389.3,139.4 399.6,123.6 409.9,110.0 420.2,99.1 430.5,90.6 440.8,84.4 451.1,79.9 461.4,76.8 471.7,74.6 482.0,73.1 492.3,72.1 502.6,71.4 512.9,70.9 523.2,70.6 533.5,70.4 543.8,70.3 554.1,70.2 564.4,70.1 574.7,70.1 585.0,70.1" fill="none" stroke="#DC2626" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<polyline points="379.0,243.0 379.0,156.5 70.0,156.5" fill="none" stroke="#64748B" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
+<circle cx="327.5" cy="243.0" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="327.5" y="257.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(50, 0)</text>
+<circle cx="379.0" cy="156.5" r="3.8" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+<text x="371.0" y="147.5" text-anchor="end" font-size="10" font-weight="500" fill="#334155">(60, 0.5)</text>
+<circle cx="430.5" cy="70.0" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="430.5" y="86.0" text-anchor="middle" font-size="10" font-weight="500" fill="#334155">(70, 1)</text>
+<line x1="150" y1="288" x2="180" y2="288" stroke="#2563EB" stroke-width="2.6"/>
+<text x="187" y="292" font-size="11" fill="#334155">Piecewise-linear L-function</text>
+<line x1="390" y1="288" x2="420" y2="288" stroke="#DC2626" stroke-width="2.0" stroke-dasharray="6,4"/>
+<text x="427" y="292" font-size="11" fill="#334155">Sigmoid 1/(1+e⁻⁰·²⁽ˣ⁻⁶⁰⁾)</text>
+</svg>
